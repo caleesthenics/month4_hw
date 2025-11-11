@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vse tovari</title>
+</head>
+<body>
+    <h1>vse tovari</h1>
+    <ul>
+        {% for product in products %}
+        <li>{{ product.name }} — {{ product.price }} ({{ product.category.name }})</li>
+        {% endfor %}
+    </ul>
+    <p><a href="{% url 'categories' %}">kategorii</a></p>
+</body>
+</html>
