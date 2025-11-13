@@ -28,7 +28,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'books',
     'magazin',
-    'basket'
+    'basket',
+    'users'
 ]
 
 MIDDLEWARE = [
