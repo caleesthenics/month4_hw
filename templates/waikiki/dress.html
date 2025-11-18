@@ -1,0 +1,16 @@
+<h1>platya</h1>
+    <ul>
+        {% for i in dress %}
+        <li>
+            <h2>{{ i.title }}</h2>
+            <p>
+                {% for tag in i.tags.all %}
+                {{ tag.name }} {% if not forloop.last %}, {% endif %}
+                {% empty %}
+                tegov net:
+                {% endfor %}
+            </p>
+
+        </li>
+        {% endfor %}
+    </ul>

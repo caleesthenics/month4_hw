@@ -6,6 +6,18 @@
     <title>Книги</title>
 </head>
 <body>
+    <form action="{% url 'search' %}" method="GET" style="text-align: center; margin: 20px 0;">
+        <input
+            type="search"
+            name="s"
+            placeholder="search"
+        >
+        <button
+            type="submit"
+        >
+            poisk
+        </button>
+    </form>
     <h1>Все книги</h1>
     <ul>
         <!-- Цикл вставить тут -->

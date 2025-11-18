@@ -29,7 +29,8 @@ INSTALLED_APPS = [
     'books',
     'magazin',
     'basket',
-    'users'
+    'users',
+    'waikiki'
 ]
 
 MIDDLEWARE = [
